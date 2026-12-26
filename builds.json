@@ -559,8 +559,12 @@
       "source_digest": "5cbeb5724bc894fd35a92a6fa3fdb2130405077f36d882ca3565f9661b7a66d7",
       "build": 76,
       "version": "1.0.0",
-      "status": "reserved",
-      "created_at": "2026-12-26T13:39:57+00:00"
+      "status": "exported",
+      "created_at": "2026-12-26T13:39:57+00:00",
+      "repository": "nielsjaspers/mailern",
+      "finished_at": "2026-12-26T13:40:35+00:00",
+      "bundle_id": "com.example.mailern",
+      "ipa_sha256": "7486fbea77e0f169a1445a8870b49aeafa389504dd5ea4ac5d1eb87c8e5c72ce"
     }
   ]
 }
