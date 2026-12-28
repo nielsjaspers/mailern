@@ -621,6 +621,16 @@
       "finished_at": "2026-12-28T00:53:58+00:00",
       "bundle_id": "com.example.mailern",
       "ipa_sha256": "1ea33ba23e290154bb2c0756ae5c2610652faae79d352b2a35008bdd39b8e4a9"
+    },
+    {
+      "source_revision": "aefd0bfca743eb9495ae07041364f522635bc4be",
+      "branch": "main",
+      "uncommitted_changes": false,
+      "source_digest": "2bcc1ef1ac22b8eac4516faf31d2bb84be5e7f740d8aa628f0a87bf3ab817452",
+      "build": 81,
+      "version": "1.0.0",
+      "status": "reserved",
+      "created_at": "2026-12-28T01:20:41+00:00"
     }
   ]
 }
